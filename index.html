@@ -101,6 +101,11 @@ h2{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.02em;line-height:1.1;margin
 .ti small{font-family:'JetBrains Mono',monospace;color:var(--a);font-size:13px}
 .ti h3{font-size:20px;margin:4px 0}
 .ti p{color:var(--mut);max-width:620px}
+.certs{list-style:none;margin:8px 0 0;padding:0;max-width:620px}
+.certs li{padding:8px 0;border-bottom:1px solid rgba(128,128,128,.2);font-size:16px}
+.certs li:last-child{border-bottom:0}
+.certs b{display:block;font-weight:600}
+.certs span{color:var(--mut);font-size:14px}
 .hire{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .hire .bx{padding:30px}
 .hire .bx:before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--a),var(--b))}
@@ -308,9 +313,13 @@ app.post(<span class="s">'/book'</span>, <span class="k">async</span> (req, res)
       </div>
       <div class="ti rv">
         <small>Certificates</small>
-        <h3>DEPI React Frontend, July 2026</h3>
-        <p>Digital Egypt Pioneers Program, plus Cisco: Introduction to Data Science and English for IT 1 and 2.</p>
-        <p style="margin-top:12px">Mostaql basics certificate, November 2026: Hsoub's Khbra exam "أساسيات العمل على مستقل", passed with a certificate issued in my name.</p>
+        <h3>Certificates</h3>
+        <ul class="certs">
+          <li><b>DEPI React Frontend</b> <span>July 2026, Digital Egypt Pioneers Program</span></li>
+          <li><b>Cisco: Introduction to Data Science</b> <span>Cisco Networking Academy</span></li>
+          <li><b>Cisco: English for IT 1 and 2</b> <span>Cisco Networking Academy</span></li>
+          <li><b>Mostaql basics</b> <span>November 2026, Hsoub Khbra exam, certificate issued in my name</span></li>
+        </ul>
       </div>
     </div>
   </div>
